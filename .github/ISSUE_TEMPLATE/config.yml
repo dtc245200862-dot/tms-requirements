@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Xem Kanban Board (TMS — Requirement Tracker)
+    url: https://github.com/dtc245200862-dot/tms-requirements/projects
+    about: Theo dõi tiến độ toàn bộ NEED, FEAT và UC trên bảng Kanban 6 cột
+  - name: Xem Traceability Matrix
+    url: https://github.com/dtc245200862-dot/tms-requirements/blob/main/docs/TRACEABILITY_MATRIX.md
+    about: Kiểm tra ma trận truy vết giữa NEED - FEAT - UC - Test Case
+  - name: Câu hỏi về quy trình RE
+    url: https://github.com/dtc245200862-dot/tms-requirements/discussions
+    about: Trao đổi và giải đáp thắc mắc về quy trình Quản lý Yêu cầu (AMS331)
